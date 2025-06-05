@@ -69,3 +69,4 @@
 2025-02-27 10:18:49 optimize queries
 2025-02-18 02:25:23 remove unused code
 2025-03-24 10:21:27 update configs
+2025-06-05 05:07:08 update docs with examples
